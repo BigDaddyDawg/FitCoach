@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#0E1420" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="TRENCH" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="TRENCH" />
+    <link rel="manifest" href="manifest.webmanifest?v=6" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
+    <link rel="apple-touch-icon" href="icon-192.png" sizes="192x192" />
+    <link rel="icon" type="image/png" href="icon-192.png" sizes="192x192" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <title>TRENCH</title>
+    <style>
+      /* Critical: RN Web flex:1 collapses to 0px unless the height chain is explicit. */
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        background: #0e1420;
+        color: #f3f5fa;
+        overscroll-behavior: none;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+      #root {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        height: 100dvh;
+      }
+      textarea,
+      input {
+        outline: none;
+        resize: none;
+      }
+      input:focus,
+      textarea:focus {
+        box-shadow: 0 0 0 2px #2f6bf0;
+      }
+      #root > div {
+        flex: 1 1 auto;
+        min-height: 0;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+    </style>
+  <meta name="theme-color" content="#0E1420">
+<meta name="description" content="Heavy work. Armor built. PBs, live coach, sessions.">
+<link rel="icon" href="/FitCoach/favicon.ico" /></head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("service-worker.js?v=6").catch(function () {});
+        });
+      }
+    </script>
+  <script src="/FitCoach/_expo/static/js/web/index-a9179e9b23086d0dad1cc752080b0b40.js" defer></script>
+</body>
+</html>
